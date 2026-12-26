@@ -35,7 +35,7 @@ Writes `data/scan_scored.csv`.
 
 ### `table_s1.py`
 
-Table S1: the AF3-derived metrics and RFTASE, compared. Runs in about a minute.
+Table S1: the AF3-derived metrics and RFTASE, compared. 
 
 ```bash
 python table_s1.py
@@ -58,8 +58,7 @@ Bonferroni correction over all the tests in the table. Writes
 
 A control for the size of the feature set: 384 features for 329 peptides. The
 whole cross-validation is repeated with the class labels randomly permuted, so
-that no real relationship between the embeddings and the labels remains. Takes
-about ten minutes, and is not needed to reproduce the figures.
+that no real relationship between the embeddings and the labels remains. 
 
 ```bash
 python permutation_test.py
