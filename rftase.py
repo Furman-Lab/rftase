@@ -20,7 +20,7 @@ from sklearn.metrics import confusion_matrix, classification_report
 # where known, and the 384 mean-pooled AF3 embedding features.
 TRAIN = "data/train_validation_mean_embeddings_labeled.csv"
 TEST = "data/test_mean_embeddings_labeled.csv"
-SCAN = "data/ND_mean_embeddings.csv"
+SCAN = "data/ND_mean_embeddings.csv.zip"
 CANDIDATES = "data/reported_candidates.txt"
 
 # Stringent cut-off used in the paper to call a sequence a candidate.
