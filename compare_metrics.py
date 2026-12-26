@@ -1,7 +1,7 @@
 """
 Compares the AF3-derived metrics (peptide pLDDT, iPAE, hydrogen bonds) with
 RFTASE, on their ability to tell MTO peptides from the rest. Panel A compares
-MTO against STO and NON together; panel B against NON alone.
+MTO against STO and NON together(non-MTO); panel B against NON alone.
 
 Every peptide was modelled five times, so each metric is first reduced to one
 value per peptide by taking that peptide's best model, which is a different
