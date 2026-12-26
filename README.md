@@ -16,7 +16,7 @@ Three scripts, each reading the files listed at its top, all in `data/`.
 
 ### `rftase.py`
 
-The classifier and the scan. Runs in seconds.
+The classifier and the scan.
 
 ```bash
 python rftase.py
@@ -35,7 +35,7 @@ Writes `data/scan_scored.csv`.
 
 ### `table_s1.py`
 
-Table S1: the AF3-derived metrics and RFTASE, compared. Runs in about a minute.
+Table S1: the AF3-derived metrics and RFTASE, compared. 
 
 ```bash
 python table_s1.py
@@ -49,17 +49,15 @@ total, keeping the worse of its two. The hydrogen bond cut-off is not fixed in
 advance: it is the crystallographic distance of 2.9 A, from PDB 1TN6, plus one
 standard deviation of the training MTO distances.
 
-Reports TP and FP rates with Wilson intervals, F1, balanced accuracy, AUC with
-a stratified bootstrap interval, and a one-sided Mann-Whitney test with a
-Bonferroni correction over all the tests in the table. Writes
-`data/table_s1.csv`.
+True and false positive rates come from applying each threshold rule to those values,
+F1 and balanced accuracy from the same classifications, and AUC from the full ranking of the scores.
+Writes `data/table_s1.csv`.
 
 ### `permutation_test.py`
 
 A control for the size of the feature set: 384 features for 329 peptides. The
 whole cross-validation is repeated with the class labels randomly permuted, so
-that no real relationship between the embeddings and the labels remains. Takes
-about ten minutes, and is not needed to reproduce the figures.
+that no real relationship between the embeddings and the labels remains. 
 
 ```bash
 python permutation_test.py
@@ -93,9 +91,6 @@ Each structural score file has five rows per peptide, one for each AF3 model,
 with peptide pLDDT, interface PAE, peptide backbone RMSD, the zinc to cysteine
 distance and the two conserved hydrogen bond distances.
 
-Sequences whose `Exp_Result` is not MTO, STO or NON are excluded from training
-and evaluation, and the scripts say how many.
-
 The files written by the scripts, `scan_scored.csv`, `table_s1.csv` and
 `permutation_null.csv`, also land in `data/`.
 
@@ -106,10 +101,7 @@ The files written by the scripts, `scan_scored.csv`, `table_s1.csv` and
 - cross-validation: stratified ten-fold with shuffling, `random_state=1`
 - decision boundary 0.50; stringent threshold 0.65
 
-The versions pinned in `requirements.txt` matter. The reported test-set figures
-were produced with scikit-learn 1.6.1; later versions shift the scores of
-peptides that sit near the 0.50 decision boundary, which moves the test-set
-rates by a few peptides.
+The versions pinned in `requirements.txt` matter. 
 
 The scores reported in the paper come from the classifier and scaler left by
 the final cross-validation fold, trained on 297 of the 329 training peptides.
