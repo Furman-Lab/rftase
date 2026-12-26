@@ -42,8 +42,7 @@ python table_s1.py
 ```
 
 Every peptide was modelled five times, so each metric is first reduced to one
-value per peptide by taking that peptide's best model, which is a different
-model for each metric: the highest peptide pLDDT, the lowest interface PAE,
+value per peptide by taking that peptide's best model: the highest peptide pLDDT, the lowest interface PAE,
 and for the hydrogen bonds the model whose two key bonds are shortest in
 total, keeping the worse of its two. The hydrogen bond cut-off is not fixed in
 advance: it is the crystallographic distance of 2.9 A, from PDB 1TN6, plus one
