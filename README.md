@@ -89,9 +89,6 @@ the Methods describe which tokens were dropped and why.
 
 Each structural score file has five rows per peptide, one for each AF3 model.
 
-Sequences whose `Exp_Result` is not MTO, STO or NON are excluded from training
-and evaluation, and the scripts say how many.
-
 The files written by the scripts, `scan_scored.csv`, `table_s1.csv` and
 `permutation_null.csv`, also land in `data/`.
 
