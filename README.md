@@ -16,7 +16,7 @@ Three scripts, each reading the files listed at its top, all in `data/`.
 
 ### `rftase.py`
 
-The classifier and the scan. Runs in seconds.
+The classifier and the scan. 
 
 ```bash
 python rftase.py
