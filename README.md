@@ -33,12 +33,12 @@ python rftase.py
 
 Writes `data/scan_scored.csv`.
 
-### `table_s1.py`
+### `compare_metrics.py`
 
-Table S1: the AF3-derived metrics and RFTASE, compared. 
+The AF3-derived metrics and RFTASE, compared. 
 
 ```bash
-python table_s1.py
+python compare_metrics.py
 ```
 
 Every peptide was modelled five times, so each metric is first reduced to one
@@ -49,9 +49,9 @@ total, keeping the worse of its two. The hydrogen bond cut-off is not fixed in
 advance: it is the crystallographic distance of 2.9 A, from PDB 1TN6, plus one
 standard deviation of the training MTO distances.
 
-True and false positive rates come from applying each threshold rule to those values,
-F1 and balanced accuracy from the same classifications, and AUC from the full ranking of the scores.
-Writes `data/table_s1.csv`.
+True and false positive rates come from applying each threshold rule to those
+values, F1 and balanced accuracy from the same classifications, and AUC from
+the full ranking of the scores. Writes `data/compare_metrics.csv`.
 
 ### `permutation_test.py`
 
