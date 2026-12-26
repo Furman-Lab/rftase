@@ -99,10 +99,7 @@ The files written by the scripts, `scan_scored.csv`, `table_s1.csv` and
 - cross-validation: stratified ten-fold with shuffling, `random_state=1`
 - decision boundary 0.50; stringent threshold 0.65
 
-The versions pinned in `requirements.txt` matter. The reported test-set figures
-were produced with scikit-learn 1.6.1; later versions shift the scores of
-peptides that sit near the 0.50 decision boundary, which moves the test-set
-rates by a few peptides.
+The versions pinned in `requirements.txt` matter. 
 
 The scores reported in the paper come from the classifier and scaler left by
 the final cross-validation fold, trained on 297 of the 329 training peptides.
