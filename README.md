@@ -111,7 +111,7 @@ this model alongside a model refitted on all the training data.
 
 The structural models were generated with AlphaFold3 through a local
 implementation (https://github.com/Kuhlman-Lab/alphafold3, commit c6d8e0a)
-and, for Supplementary Fig. S7, with LocalColabFold
+and, for Supplementary Fig. S9, with LocalColabFold
 (https://github.com/YoshitakaMo/localcolabfold, ColabFold v1.5.5, commit
 406d4c6). Neither is part of this repository.
 
